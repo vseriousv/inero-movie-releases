@@ -5,7 +5,7 @@ the built-in terminal edit the timeline, and export a vertical reel that follows
 
 Website: [movie.inero.ai](https://movie.inero.ai)
 
-**Latest version: 0.1.4** ([what's new](https://github.com/vseriousv/inero-movie-releases/releases/tag/v0.1.4))
+**Latest version: 0.1.5** ([what's new](https://github.com/vseriousv/inero-movie-releases/releases/tag/v0.1.5))
 
 ## What it does
 
